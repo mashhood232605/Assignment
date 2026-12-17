@@ -42,7 +42,6 @@ else:
     print("Average Temperature:", round(month_data["Temperature"].mean(), 2), "C")
     print("Average Humidity:", round(month_data["Humidity"].mean(), 2), "%")
 
-
 # Common Temperature Chart Function
 def temperature_chart(data):
     for index, row in data.iterrows():
@@ -52,7 +51,6 @@ def temperature_chart(data):
             row["Temperature"],
             "C",
         )
-
 
 # 3. Temperature Chart
 print("\nTEMPERATURE CHART")
