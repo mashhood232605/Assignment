@@ -1,9 +1,10 @@
 import pandas as pd
+
 df = pd.read_csv("new.txt")
 
 ### Data to Data Format
 df["Date"] = pd.to_datetime(df["Date"])
-print("The Original Data is :\n",df)
+print("The Original Data is :\n", df)
 
 
 ### 1
@@ -40,7 +41,6 @@ print("Average Humidity:", round(month_data["Humidity"].mean(), 2), "%")
 print("\nTEMPERATURE CHART")
 
 for index, row in year_data.iterrows():
-
     print(row["Date"].strftime("%d"), "+" * row["Temperature"], row["Temperature"], "C")
 
 
@@ -48,11 +48,7 @@ for index, row in year_data.iterrows():
 
 print("\nBONUS CHART")
 
-month_data = month_data.sort_values(
-    by="Temperature",
-    ascending=False
-)
+month_data = month_data.sort_values(by="Temperature", ascending=False)
 
 for index, row in month_data.iterrows():
-
     print(row["Date"].strftime("%d"), "+" * row["Temperature"], row["Temperature"], "C")
