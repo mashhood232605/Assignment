@@ -1,5 +1,3 @@
-from logging import root
-
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.linear_model import LinearRegression
@@ -13,7 +11,6 @@ from sklearn.metrics import (
 NEW_HOUSE_AREA = 1600
 NEW_HOUSE_BEDROOMS = 3
 
-# Dataset
 Data = {
     "Area": [1000, 1200, 1500, 1800, 2000,
              2200, 2500, 2800, 3000, 3200],
